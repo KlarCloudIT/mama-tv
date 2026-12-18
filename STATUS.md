@@ -15,7 +15,7 @@
 | 12 | RTP 1 | ok | iptv-org |
 | 13 | RTP 2 | keine Antwort vom Server (behalten) | iptv-org |
 | 14 | RTP Notícias | ok | iptv-org |
-| 15 | RTP Memória | keine Antwort vom Server (behalten) | iptv-org |
+| 15 | RTP Memória | ok | iptv-org |
 | 16 | RTP Madeira | ok | iptv-org |
 | 17 | RTP Açores | ok | iptv-org |
 | 18 | RTP África | ok | iptv-org |

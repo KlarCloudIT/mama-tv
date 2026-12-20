@@ -54,14 +54,13 @@ def parse_m3u(path):
 
 
 def previous(path):
-    """nr -> (url, ua) aus der bisherigen mama.m3u."""
+    """Sendername -> (url, ua) aus der bisherigen mama.m3u (nach Name, damit Umnummerieren nichts vertauscht)."""
     res, nr, ua = {}, None, None
     if not Path(path).exists():
         return res
     for line in Path(path).read_text(encoding="utf-8").splitlines():
         if line.startswith("#EXTINF"):
-            m = re.search(r'tvg-chno="(\d+)"', line)
-            nr, ua = (int(m.group(1)) if m else None), None
+            nr, ua = line.rsplit(",", 1)[-1].strip(), None
         elif line.startswith("#EXTVLCOPT:http-user-agent="):
             ua = line.split("=", 1)[1]
         elif line and not line.startswith("#") and nr is not None:
@@ -106,8 +105,8 @@ def main():
             c.append((url, ua, "iptv-org" + (" (geo)" if geo else "")))
         if t and t["geo"]:
             c += [(u, None, "TDTChannels (geo)") for u in t["urls"]]
-        if ch["nr"] in prev:
-            c.append((prev[ch["nr"]][0], prev[ch["nr"]][1], "letzte Liste"))
+        if ch["name"] in prev:
+            c.append((prev[ch["name"]][0], prev[ch["name"]][1], "letzte Liste"))
         c += [(u, None, "Ersatz") for u in ch.get("fallback", [])]
         seen, uniq = set(), []
         for item in c:

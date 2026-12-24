@@ -234,30 +234,6 @@
       "fallback": [
         "https://tvbrasil-stream.ebc.com.br/index.m3u8"
       ]
-    },
-    {
-      "nr": 22,
-      "name": "TV Cultura",
-      "group": "Brasil",
-      "epg": "",
-      "tdt": "",
-      "iptv": "TVCultura.br",
-      "nur": "tvcultura.stream.uol.com.br",
-      "fallback": [
-        "https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8"
-      ]
-    },
-    {
-      "nr": 23,
-      "name": "SBT News",
-      "group": "Brasil",
-      "epg": "",
-      "tdt": "",
-      "iptv": "SBTNews.br",
-      "nur": "dai.google.com",
-      "fallback": [
-        "https://dai.google.com/linear/hls/event/1XSOdtQ0SH2G8OEmEfGgjQ/master.m3u8"
-      ]
     }
   ]
 }

@@ -8,7 +8,7 @@
 | 4 | RTP Memória | ok | iptv-org |
 | 5 | RTP Mundo | ok | iptv-org |
 | 6 | RTP Madeira | ok | iptv-org |
-| 7 | RTP Açores | keine Antwort vom Server (behalten) | iptv-org |
+| 7 | RTP Açores | ok | iptv-org |
 | 8 | RTP África | ok | iptv-org |
 | 9 | Porto Canal | ok | iptv-org |
 | 10 | ARTV Parlamento | ok | iptv-org |
@@ -21,3 +21,7 @@
 | 17 | Canal Extremadura | ok | TDTChannels |
 | 18 | TV Canaria | ok | TDTChannels |
 | 19 | ETB 2 | ok | TDTChannels |
+| 20 | Cubavisión Internacional | keine Antwort vom Server (behalten) | iptv-org |
+| 21 | TV Brasil | ok | iptv-org |
+| 22 | TV Cultura | ok | iptv-org |
+| 23 | SBT News | ok | iptv-org |

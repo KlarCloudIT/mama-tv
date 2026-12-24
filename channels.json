@@ -209,6 +209,55 @@
       "fallback": [
         "https://cdn1.etbon.eus/etb2/index.m3u8"
       ]
+    },
+    {
+      "nr": 20,
+      "name": "Cubavisión Internacional",
+      "group": "Cuba",
+      "epg": "",
+      "tdt": "",
+      "iptv": "CubavisionInternacional.cu",
+      "nur": "teveo.cu",
+      "referrer": "https://teveo.cu/",
+      "fallback": [
+        "https://cdn.teveo.cu/live/video/A36pWmuWvZBQskuZ/ngrp:gppfydfzpSUn9Udy.stream/playlist.m3u8"
+      ]
+    },
+    {
+      "nr": 21,
+      "name": "TV Brasil",
+      "group": "Brasil",
+      "epg": "",
+      "tdt": "",
+      "iptv": "TVBrasil.br",
+      "nur": "ebc.com.br",
+      "fallback": [
+        "https://tvbrasil-stream.ebc.com.br/index.m3u8"
+      ]
+    },
+    {
+      "nr": 22,
+      "name": "TV Cultura",
+      "group": "Brasil",
+      "epg": "",
+      "tdt": "",
+      "iptv": "TVCultura.br",
+      "nur": "tvcultura.stream.uol.com.br",
+      "fallback": [
+        "https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8"
+      ]
+    },
+    {
+      "nr": 23,
+      "name": "SBT News",
+      "group": "Brasil",
+      "epg": "",
+      "tdt": "",
+      "iptv": "SBTNews.br",
+      "nur": "dai.google.com",
+      "fallback": [
+        "https://dai.google.com/linear/hls/event/1XSOdtQ0SH2G8OEmEfGgjQ/master.m3u8"
+      ]
     }
   ]
 }

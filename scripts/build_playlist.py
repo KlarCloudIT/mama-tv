@@ -69,9 +69,12 @@ def previous(path):
     return res
 
 
-def works(url, ua, timeout=12):
+def works(url, ua, referrer=None, timeout=12):
     try:
-        req = urllib.request.Request(url, headers={"User-Agent": ua or UA_DEFAULT})
+        headers = {"User-Agent": ua or UA_DEFAULT}
+        if referrer:
+            headers["Referer"] = referrer
+        req = urllib.request.Request(url, headers=headers)
         with urllib.request.urlopen(req, timeout=timeout) as r:
             head = r.read(2048)
             return r.status == 200 and b"#EXTM3U" in head
@@ -108,6 +111,9 @@ def main():
         if ch["name"] in prev:
             c.append((prev[ch["name"]][0], prev[ch["name"]][1], "letzte Liste"))
         c += [(u, None, "Ersatz") for u in ch.get("fallback", [])]
+        # "nur": nur Adressen des Senders selbst zulassen, keine fremden Server
+        if ch.get("nur"):
+            c = [x for x in c if ch["nur"] in x[0]]
         seen, uniq = set(), []
         for item in c:
             if item[0] not in seen:
@@ -121,7 +127,7 @@ def main():
         if a.no_check:
             return ch, cands[0], "ungeprueft"
         for cand in cands:
-            if works(cand[0], cand[1]):
+            if works(cand[0], cand[1], ch.get("referrer")):
                 return ch, cand, "ok"
         keep = next((c for c in cands if c[2] == "letzte Liste"), cands[0])
         return ch, keep, "keine Antwort vom Server (behalten)"
@@ -139,6 +145,8 @@ def main():
         lines.append(f'#EXTINF:-1{epg} tvg-chno="{ch["nr"]}" group-title="{ch["group"]}",{ch["name"]}')
         if cand[1]:
             lines.append(f"#EXTVLCOPT:http-user-agent={cand[1]}")
+        if ch.get("referrer"):
+            lines.append(f"#EXTVLCOPT:http-referrer={ch['referrer']}")
         lines.append(cand[0])
     Path(a.out).write_text("\n".join(lines) + "\n", encoding="utf-8")
     Path(a.status).write_text("\n".join(status) + "\n", encoding="utf-8")

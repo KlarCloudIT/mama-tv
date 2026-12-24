@@ -21,9 +21,11 @@ jobs:
           git clone --depth 1 https://github.com/LaQuay/TDTChannels /tmp/tdt
           curl -fsSL -o /tmp/es.m3u https://raw.githubusercontent.com/iptv-org/iptv/master/streams/es.m3u
           curl -fsSL -o /tmp/pt.m3u https://raw.githubusercontent.com/iptv-org/iptv/master/streams/pt.m3u
+          curl -fsSL -o /tmp/cu.m3u https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cu.m3u
+          curl -fsSL -o /tmp/br.m3u https://raw.githubusercontent.com/iptv-org/iptv/master/streams/br.m3u
 
       - name: Liste bauen und Streams pruefen
-        run: python3 scripts/build_playlist.py --tdt /tmp/tdt/TELEVISION.md --iptv /tmp/es.m3u /tmp/pt.m3u
+        run: python3 scripts/build_playlist.py --tdt /tmp/tdt/TELEVISION.md --iptv /tmp/es.m3u /tmp/pt.m3u /tmp/cu.m3u /tmp/br.m3u
 
       - name: Aenderungen speichern
         run: |

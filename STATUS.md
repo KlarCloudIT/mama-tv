@@ -5,11 +5,11 @@
 | 1 | RTP 1 | ok | iptv-org |
 | 2 | RTP 2 | keine Antwort vom Server (behalten) | iptv-org |
 | 3 | RTP Notícias | ok | iptv-org |
-| 4 | RTP Memória | ok | iptv-org |
+| 4 | RTP Memória | keine Antwort vom Server (behalten) | iptv-org |
 | 5 | RTP Mundo | ok | iptv-org |
 | 6 | RTP Madeira | ok | iptv-org |
 | 7 | RTP Açores | ok | iptv-org |
-| 8 | RTP África | keine Antwort vom Server (behalten) | iptv-org |
+| 8 | RTP África | ok | iptv-org |
 | 9 | Porto Canal | ok | iptv-org |
 | 10 | ARTV Parlamento | ok | iptv-org |
 | 11 | TVG | ok | TDTChannels |

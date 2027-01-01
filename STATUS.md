@@ -21,5 +21,5 @@
 | 17 | Canal Extremadura | ok | TDTChannels |
 | 18 | TV Canaria | ok | TDTChannels |
 | 19 | ETB 2 | ok | TDTChannels |
-| 20 | Cubavisión Internacional | ok | iptv-org |
+| 20 | Cubavisión Internacional | keine Antwort vom Server (behalten) | iptv-org |
 | 21 | TV Brasil | ok | iptv-org |
